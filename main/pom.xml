@@ -66,13 +66,13 @@
         <dependency>
             <groupId>com.microsoft.sqlserver</groupId>
             <artifactId>mssql-jdbc</artifactId>
-            <version>8.2.0.jre8</version>
+            <version>10.2.4.jre8</version>
             <scope>test</scope>
         </dependency>
         <dependency>
             <groupId>com.microsoft.sqlserver</groupId>
             <artifactId>mssql-jdbc</artifactId>
-            <version>8.2.0.jre8</version>
+            <version>10.2.4.jre8</version>
             <scope>compile</scope>
         </dependency>
 
